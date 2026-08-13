@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> **PromptShields is being rebuilt — the next version ships under a new name: Canarywall.**
+>
+> This version works, but it has rough edges: the ML models were scored on their
+> own training distribution (so the reported F1 doesn't reflect real-world
+> accuracy), and detection on novel attacks is limited. It's a useful layer, not
+> a complete defense.
+>
+> **Canarywall** is a ground-up, lightweight rebuild — one dependency, no bundled
+> ML, and a cryptographically-verified canary that *proves* a system-prompt leak
+> instead of guessing at it. Honest numbers, stated plainly.
+>
+> ⭐ **Star / watch this space — Canarywall drops here soon.**
 
 
 # PromptShields
